@@ -1,6 +1,13 @@
 Brainsets documentation
 =======================
 
+.. warning::
+    **This package is no longer maintained.** All functionality has moved to
+    `torch_brain <https://torch-brain.readthedocs.io/en/latest/>`__, where active development continues.
+
+    The ``brainsets`` command line tool now ships with ``torch_brain`` and works as before.
+    See the `migration guide <https://github.com/neuro-galaxy/torch_brain/blob/main/howto/MIGRATE_TO_v0.2.md>`__ for details.
+
 **brainsets** is a Python package for processing neural data into a standardized format.
 
 If you encounter any bugs or have feature requests, please submit them to our
