@@ -57,6 +57,11 @@ html_theme_options = {
             "icon": "fa-brands fa-python",
         },
     ],
+    "announcement": (
+        "⚠️ <strong>brainsets is deprecated</strong> and has moved to "
+        '<a href="https://torch-brain.readthedocs.io/en/latest/">torch_brain</a>. '
+        'See the <a href="https://github.com/neuro-galaxy/torch_brain/blob/main/howto/MIGRATE_TO_v0.2.md">migration guide</a>.'
+    ),
     "navbar_align": "left",
     "navbar_start": ["navbar-logo"],
     "navbar_center": ["navbar-nav"],

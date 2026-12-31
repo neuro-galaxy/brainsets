@@ -6,4 +6,4 @@ sphinx-inline-tabs
 sphinx-design
 sphinx-copybutton
 sphinxcontrib-sass
-git+https://github.com/neuro-galaxy/torch_brain
+torch_brain==0.1.2
